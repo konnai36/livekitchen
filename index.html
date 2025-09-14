@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Marcy｜Marcy*s kitchen</title>
+  <meta name="description" content="Marcyによる出張シェフサービス【Marcy*s kitchen】。関東一円どこでも出張無料で伺います。イタリアン・フレンチを中心に、和食や中華も対応可能！" />
+  <style>
+    :root {
+      --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --accent:#ef4444; --accent-ink:#fff;
+      --radius:16px; --shadow:0 6px 24px rgba(2,6,23,0.08),0 2px 6px rgba(2,6,23,0.06);
+    }
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Hiragino Sans","Noto Sans JP","Helvetica Neue",Arial,"Apple Color Emoji","Segoe UI Emoji",sans-serif;}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1080px;margin:0 auto;padding:24px;display:grid;gap:24px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px}
+    .title{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:0 0 8px}
+    .sub{color:var(--muted);margin:0 0 16px}
+    .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+    .btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 18px;border:1px solid var(--line);background:#fff}
+    .btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+    .media{position:relative;aspect-ratio:16/9;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#eee}
+    .media img{width:100%;height:100%;object-fit:cover}
+    .slider{position:relative;overflow:hidden;border-radius:var(--radius);border:1px solid var(--line)}
+    .slides{display:flex;transition:transform 0.5s ease}
+    .slides img{width:100%;flex-shrink:0;object-fit:cover;aspect-ratio:16/9}
+    .slider button{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,0.5);color:#fff;border:none;border-radius:50%;width:40px;height:40px;cursor:pointer}
+    .slider .prev{left:10px}
+    .slider .next{right:10px}
+    .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+    .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+    .muted{color:var(--muted)}
+    .review{border-top:1px solid var(--line);padding-top:16px;margin-top:16px}
+    .qa{border-top:1px solid var(--line);padding-top:16px;margin-top:16px}
+    ol.flow{counter-reset:step;list-style:none;padding:0;display:grid;gap:12px}
+    ol.flow li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;counter-increment:step;position:relative}
+    ol.flow li::before{content:counter(step);position:absolute;left:-12px;top:-12px;background:var(--accent);color:#fff;font-weight:bold;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 4px rgba(0,0,0,0.1)}
+    footer{margin:32px 0 12px;color:var(--muted);font-size:14px;text-align:center}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="grid-2">
+      <div class="card">
+        <h1 class="title">Marcy*s kitchen</h1>
+        <p class="sub">ご自宅がレストランに。<br>出張シェフ <strong>Marcy</strong> が贈る本格コース料理</p>
+        <p>本店は東京・品川、<strong>関東一円どこでも出張費無料！</strong></p>
+        <p>マリーン・ルージュをはじめ多くの有名レストランで修行した、経験豊富なシェフが伺います。</p>
+        <p><strong>4年の出張シェフ経験</strong>があり、ワンストップであらゆるニーズに対応可能。<br>
+        多くの出張シェフサービスが既製品を使っているのに対し、<strong>Marcy*s kitchenはすべて手作り</strong>で提供するのが最大の魅力！<br>
+        <strong>評判はめちゃくちゃ良く、リピーター続出！</strong></p>
+        <div class="cta">
+          <a class="btn primary" href="#booking">予約する</a>
+          <a class="btn" href="#menu">メニューを見る</a>
+        </div>
+      </div>
+      <div class="media">
+        <img src="img/photo_999.jpg" alt="シェフMarcyの写真" />
+      </div>
+    </section>
+
+    <section class="card" id="gallery">
+      <h2>ギャラリー</h2>
+      <div class="slider">
+        <div class="slides">
+          <img src="img/photo_002.jpg" alt="料理写真02">
+          <img src="img/photo_003.jpg" alt="料理写真03">
+          <img src="img/photo_004.jpg" alt="料理写真04">
+          <img src="img/photo_005.jpg" alt="料理写真05">
+          <img src="img/photo_006.jpg" alt="料理写真06">
+          <img src="img/photo_007.jpg" alt="料理写真07">
+          <img src="img/photo_008.jpg" alt="料理写真08">
+          <img src="img/photo_010.jpg" alt="料理写真10">
+          <img src="img/photo_011.jpg" alt="料理写真11">
+          <img src="img/photo_012.jpg" alt="料理写真12">
+          <img src="img/photo_013.jpg" alt="料理写真13">
+          <img src="img/photo_014.jpg" alt="料理写真14">
+          <img src="img/photo_015.jpg" alt="料理写真15">
+          <img src="img/photo_016.jpg" alt="料理写真16">
+          <img src="img/photo_017.jpg" alt="料理写真17">
+          <img src="img/photo_018.jpg" alt="料理写真18">
+          <img src="img/photo_019.jpg" alt="料理写真19">
+          <img src="img/photo_020.jpg" alt="料理写真20">
+          <img src="img/photo_021.jpg" alt="料理写真21">
+          <img src="img/photo_022.jpg" alt="料理写真22">
+          <img src="img/photo_023.jpg" alt="料理写真23">
+          <img src="img/photo_024.jpg" alt="料理写真24">
+          <img src="img/photo_025.jpg" alt="料理写真25">
+          <img src="img/photo_026.jpg" alt="料理写真26">
+          <img src="img/photo_027.jpg" alt="料理写真27">
+          <img src="img/photo_028.jpg" alt="料理写真28">
+
+        </div>
+        <button class="prev">‹</button>
+        <button class="next">›</button>
+      </div>
+    </section>
+
+    <section class="card" id="profile">
+      <h2>シェフプロフィール</h2>
+      <p>Marcy（マーシー）｜出張シェフ</p>
+      <ul class="muted">
+        <li>マリーン・ルージュをはじめ、多くの有名レストランで経験を積む</li>
+        <li>イタリア・フランス料理を専門に、和食・中華も幅広く対応</li>
+        <li>食品衛生責任者・調理師免許 保有</li>
+        <li>出張シェフ歴4年・提供実績200件以上</li>
+        <li>お子さま・高齢者・アレルギー対応に柔軟対応</li>
+      </ul>
+    </section>
+
+    <section class="card" id="menu">
+      <h2>コースメニュー</h2>
+      <p>得意料理は<strong>イタリアン・フレンチ</strong>。和食や中華も対応できます（※寿司以外）</p>
+      <div class="grid-3">
+        <div>
+          <h3>カジュアル（¥7,000〜）</h3>
+          <ul class="muted">
+            <li>前菜・スープ</li>
+            <li>季節のパスタ</li>
+            <li>本日のメイン・デザート</li>
+          </ul>
+        </div>
+        <div>
+          <h3>スタンダード（¥15,000〜）</h3>
+          <ul class="muted">
+            <li>前菜・魚料理・肉料理</li>
+            <li>リゾットorパスタ</li>
+            <li>デザート</li>
+          </ul>
+        </div>
+        <div>
+          <h3>アニバーサリー（¥30,000〜）</h3>
+          <ul class="muted">
+            <li>乾杯アミューズ</li>
+            <li>魚＆肉Wメイン</li>
+            <li>ケーキ付き</li>
+          </ul>
+        </div>
+      </div>
+      <p class="muted">※ 30,000円以上の特別コースもご相談可能です。</p>
+    </section>
+
+    <section class="card" id="flow">
+      <h2>ご利用の流れ</h2>
+      <ol class="flow">
+        <li><strong>お問い合わせ</strong><br><span class="muted">ご希望日程・人数・コース内容をお知らせください。</span></li>
+        <li><strong>お打ち合わせ</strong><br><span class="muted">メニューや食材・アレルギーなど細かい内容を決定します。</span></li>
+        <li><strong>当日ご訪問・調理</strong><br><span class="muted">買い出し・調理・提供・片付けまで全て対応します。</span></li>
+      </ol>
+    </section>
+
+    <section class="card" id="reviews">
+      <h2>お客様の声</h2>
+      <div class="review">
+        <strong>★★★★★</strong>
+        <p class="muted">誕生日で利用しました。味も盛り付けも最高！家族も大喜びでした。（横浜市 / 30代女性）</p>
+      </div>
+      <div class="review">
+        <strong>★★★★★</strong>
+        <p class="muted">子どもがいても安心してお願いできました。アレルギー対応もバッチリ！（川崎市 / 40代男性）</p>
+      </div>
+      <div class="review">
+        <strong>★★★★☆</strong>
+        <p class="muted">会社のパーティーで利用。段取りがスムーズで料理も豪華！（渋谷区 / 50代女性）</p>
+      </div>
+    </section>
+
+    <section class="card" id="qa">
+      <h2>よくある質問（Q&A）</h2>
+      <div class="qa">
+        <strong>Q. キッチン設備がなくても大丈夫？</strong>
+        <p class="muted">A. はい、簡易IHや調理器具を持参するのでご安心ください。</p>
+      </div>
+      <div class="qa">
+        <strong>Q. 何人からお願いできますか？</strong>
+        <p class="muted">A. 2名様から承っております。大人数の場合もお気軽にご相談ください。</p>
+      </div>
+      <div class="qa">
+        <strong>Q. 子ども連れや高齢者がいても大丈夫？</strong>
+        <p class="muted">A. もちろん大丈夫です。お子様向けややわらかめのメニューにも対応します。</p>
+      </div>
+      <div class="qa">
+        <strong>Q. 食材の買い出しもしてもらえますか？</strong>
+        <p class="muted">A. はい、当日の買い出しから片付けまで対応しますので手ぶらでお楽しみいただけます。</p>
+      </div>
+      <div class="qa">
+        <strong>Q. キャンセルポリシーは？</strong>
+        <p class="muted">A. 3日前までのキャンセルは無料、それ以降は50%、当日は100%のキャンセル料を頂戴いたします。</p>
+      </div>
+      <div class="qa">
+        <strong>Q. 支払い方法は？</strong>
+        <p class="muted">A. 現金、銀行振込、クレジットカード、PayPayなど各種キャッシュレス決済に対応しています。</p>
+      </div>
+    </section>
+
+    <section class="card" id="booking">
+      <h2>ご予約・お問い合わせ</h2>
+      <p>ご希望日時・人数・コースを添えてご連絡ください。</p>
+      <div class="cta">
+        <a class="btn primary" href="https://forms.gle/">予約フォーム</a>
+        <a class="btn" href="mailto:info@marcyskitchen.jp">メールする</a>
+        <a class="btn" href="tel:090-0000-0000">電話する</a>
+      </div>
+    </section>
+
+
+  <script>
+    const slides = document.querySelector('.slides');
+    const slideImgs = document.querySelectorAll('.slides img');
+    const prev = document.querySelector('.prev');
+    const next = document.querySelector('.next');
+    let index = 0;
+
+    function showSlide(i){
+      index = (i + slideImgs.length) % slideImgs.length;
+      slides.style.transform = `translateX(${-index * 100}%)`;
+    }
+    prev.addEventListener('click',()=>showSlide(index-1));
+    next.addEventListener('click',()=>showSlide(index+1));
+  </script>
+
+
+    <footer>
+      <p>© <span id="y"></span> Marcy*s kitchen（運営：合同会社おかゆ｜<a href="https://okayu-llc.jp" target="_blank">okayu-llc.jp</a>）</p>
+    </footer>
+  </div>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
